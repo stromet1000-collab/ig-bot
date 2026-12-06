@@ -1,0 +1,58 @@
+{
+  "artboards": [
+    {
+      "file": "Carousel-1.dc.html",
+      "x": 0,
+      "y": 2400,
+      "w": 1080,
+      "h": 1350,
+      "title": "Carousel slide 1 of 5"
+    },
+    {
+      "file": "Carousel-2.dc.html",
+      "x": 1160,
+      "y": 2400,
+      "w": 1080,
+      "h": 1350,
+      "title": "Carousel slide 2 of 5"
+    },
+    {
+      "file": "Carousel-3.dc.html",
+      "x": 2320,
+      "y": 2400,
+      "w": 1080,
+      "h": 1350,
+      "title": "Carousel slide 3 of 5"
+    },
+    {
+      "file": "Carousel-4.dc.html",
+      "x": 3480,
+      "y": 2400,
+      "w": 1080,
+      "h": 1350,
+      "title": "Carousel slide 4 of 5"
+    },
+    {
+      "file": "Carousel-5.dc.html",
+      "x": 4640,
+      "y": 2400,
+      "w": 1080,
+      "h": 1350,
+      "title": "Carousel slide 5 of 5"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "c",
+      "x": 0,
+      "y": 2160,
+      "w": 240,
+      "maxW": 5720,
+      "text": "Carousel – Ana’s first client story + Comment FREELANCE",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
